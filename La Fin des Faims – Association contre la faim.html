@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>La Fin des Faims – Association contre la faim</title>
+<meta name="claude:search" content="Site d’une association française (loi 1901) basée à Paris qui agit contre la faim, en lien avec l’objectif de développement durable « Zéro faim ». On y découvre ses projets au Cambodge (ferme collective, cantine pour enfants), comment adhérer et la contacter. Style chaleureux, tons de blé et de pain.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf7ef; --surface:#f2e9d8; --ink:#2b2118; --muted:#6a5b4b;
+  --accent:#b8860b; --accent-ink:#fff; --green:#3f5b3a; --line:#decfb3;
+  color-scheme: light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1b1610; --surface:#272016; --ink:#f3e9d6; --muted:#b9a98f;
+    --accent:#e0a82e; --accent-ink:#1b1610; --green:#9dbb92; --line:#3b3224;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1b1610; --surface:#272016; --ink:#f3e9d6; --muted:#b9a98f;
+  --accent:#e0a82e; --accent-ink:#1b1610; --green:#9dbb92; --line:#3b3224;
+  color-scheme: dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "Work Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem 0;flex-wrap:wrap}
+.logo{font:800 1.35rem "Fraunces",Georgia,serif;text-decoration:none}
+nav{display:flex;gap:1.25rem;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--ink);text-decoration:underline}
+.hero{padding:3.5rem 0 4rem}
+.hero h1{font-size:clamp(2.8rem,9vw,6.5rem);font-weight:800;letter-spacing:-.02em;max-width:14ch}
+.hero p{max-width:38rem;font-size:1.2rem;color:var(--muted);margin:1.5rem 0 2rem}
+.btns{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.85rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--ink)}
+.btn:hover{filter:brightness(1.08)}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1rem}
+.lead{max-width:40rem;color:var(--muted)}
+.grid{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));margin-top:2rem}
+.grid h3{font-size:1.4rem;margin-bottom:.4rem}
+.grid p{margin:0;color:var(--muted)}
+.grid > div{border-left:4px solid var(--accent);padding-left:1rem}
+.band{background:var(--surface)}
+.x{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.5rem 0}
+.amounts button{font:600 1.1rem "Work Sans",sans-serif;padding:.8rem 1.4rem;border-radius:.6rem;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.amounts button[aria-pressed="true"]{border-color:var(--accent);background:var(--accent);color:var(--accent-ink)}
+#impact{font-family:"Fraunces",Georgia,serif;font-size:1.25rem;min-height:2.6em;margin:0 0 1.5rem}
+.note{font-size:.9rem;color:var(--muted)}
+.stats{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));margin-top:2rem}.stats strong{display:block;font:800 clamp(2rem,6vw,3rem)/1 "Fraunces",Georgia,serif;color:var(--accent);margin-bottom:.4rem}.stats span{color:var(--muted)}dl{display:grid;grid-template-columns:minmax(8rem,12rem) 1fr;gap:.9rem 1.5rem;margin:2rem 0 0}dt{font-weight:600}dd{margin:0;color:var(--muted)}@media(max-width:40rem){dl{grid-template-columns:1fr;gap:.2rem}dd{margin-bottom:.8rem}}.src{font-size:.9rem;color:var(--muted)}.src a{color:var(--muted)}footer{border-top:1px solid var(--line);padding:2rem 0 2.5rem;color:var(--muted);font-size:.95rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="logo" href="#top">La Fin des Faims</a>
+  <nav aria-label="Navigation principale">
+    <a href="#projets">Projets</a>
+    <a href="#pourquoi">Pourquoi agir</a>
+    <a href="#cambodge">Cambodge</a>
+    <a href="#adherer">Adhérer</a>
+    <a href="#association">Association</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <h1>Que plus personne n’ait faim.</h1>
+    <p>La Fin des Faims est une association parisienne qui monte des projets pour réduire l’insécurité alimentaire. Notre premier terrain d’action : le Cambodge, dans le cadre de l’objectif de développement durable n° 2, « Zéro faim ».</p>
+    <div class="btns">
+      <a class="btn primary" href="#projets">Découvrir nos projets</a>
+      <a class="btn ghost" href="#adherer">Adhérer</a>
+    </div>
+  </div>
+
+  <section id="projets" class="band">
+    <div class="wrap">
+      <h2>Nos deux projets</h2>
+      <p class="lead">Une production locale pour nourrir les habitants, et un repas assuré pour les enfants.</p>
+      <div class="grid">
+        <div>
+          <h3>Une ferme collective</h3>
+          <p>Une ferme solidaire produisant des fruits et légumes locaux, de saison, avec une agriculture durable et respectueuse de l’environnement. Gérée par l’association et exploitée par des habitants bénévoles, qui profitent ensuite des récoltes. Les habitants les plus en difficulté gagnent en autonomie, et la ferme devient un lieu de solidarité et d’insertion sociale.</p>
+        </div>
+        <div>
+          <h3>Une cantine pour les enfants</h3>
+          <p>Une cantine gratuite pour les enfants de familles en précarité, avec des menus équilibrés adaptés à leurs besoins, pour une nutrition stable et suffisante. Financée par des dons et des aides d’organismes, elle pourra être approvisionnée en produits frais par la ferme collective. C’est aussi un lieu d’échanges et de rassemblement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pourquoi">
+    <div class="wrap">
+      <h2>Pourquoi agir</h2>
+      <p class="lead">La faim freine l’éducation, la santé et l’égalité entre les sexes : sans elle réglée, les autres objectifs de développement durable ne peuvent pas être atteints.</p>
+      <div class="stats">
+        <div><strong>45 millions</strong><span>d’enfants souffraient d’émaciation dans le monde en 2022</span></div>
+        <div><strong>148 millions</strong><span>d’enfants avaient un retard de croissance en 2022</span></div>
+        <div><strong>600 millions</strong><span>de personnes pourraient souffrir de la faim d’ici 2030 selon les projections</span></div>
+      </div>
+      <p class="lead" style="margin-top:2rem">Les niveaux de faim n’ont jamais été aussi alarmants depuis 2005, alors que le prix des denrées alimentaires ne cesse de croître, notamment à cause de la pandémie et des conflits géopolitiques.</p>
+    </div>
+  </section>
+
+  <section id="cambodge" class="band">
+    <div class="wrap">
+      <h2>Notre pays d’action : le Cambodge</h2>
+      <dl>
+        <dt>Localisation</dt>
+        <dd>Asie du Sud-Est. Le pays est bordé par la Thaïlande (ouest et nord-ouest), le Laos (nord-est) et le Viêt Nam (est et sud-est).</dd>
+        <dt>Situation politique</dt>
+        <dd>Monarchie constitutionnelle dirigée symboliquement par le roi Norodom Sihamoni. Le pouvoir est contrôlé par le Parti du peuple cambodgien : Hun Manet est Premier ministre depuis août 2023 et Hun Sen, Premier ministre de 1985 à 2023, préside le Sénat. Le régime est considéré comme autoritaire, avec des problèmes de droits humains, mais le gouvernement est plutôt stable.</dd>
+        <dt>Démographie</dt>
+        <dd>17,85 millions d’habitants en 2025 (Banque mondiale), environ 18,05 millions projetés en 2026. Croissance d’environ 1,14 % à 1,18 % par an, soit une densité d’environ 102 habitants par km².</dd>
+        <dt>Développement</dt>
+        <dd>PIB estimé à 51,27 milliards de dollars en 2025. Taux d’alphabétisation de 84 % en 2024 et scolarisation d’environ 97 % à l’école primaire.</dd>
+      </dl>
+      <p class="src">Sources :
+        <a href="https://fr.wikipedia.org/wiki/Fronti%C3%A8res_du_Cambodge">Wikipédia</a>,
+        <a href="https://www.diplomatie.gouv.fr/fr/information-par-pays/cambodge/presentation-du-cambodge">France Diplomatie</a>,
+        <a href="https://donnees.banquemondiale.org/pays/cambodge">Banque mondiale</a>,
+        <a href="https://www.worldometers.info/fr/demographie/cambodge-demographie/">Worldometer</a>.
+      </p>
+    </div>
+  </section>
+
+  <section id="adherer">
+    <div class="wrap">
+      <h2>Adhérer et soutenir</h2>
+      <p class="lead">Selon vos moyens et votre envie de vous impliquer, trois façons de rejoindre l’association.</p>
+      <div class="grid">
+        <div><h3>Membre actif</h3><p>10 € de cotisation par an. Vous participez à la vie de l’association et à son assemblée générale.</p></div>
+        <div><h3>Membre bienfaiteur</h3><p>10 € de droit d’entrée, puis une cotisation annuelle de 100 €, fixée chaque année par l’assemblée générale.</p></div>
+        <div><h3>Membre d’honneur</h3><p>Réservé à celles et ceux qui ont rendu des services signalés à l’association. Pas de cotisation.</p></div>
+      </div>
+      <p class="lead" style="margin-top:2rem">Vous pouvez aussi faire un don, proposer un mécénat ou un parrainage d’entreprise, ou venir à nos événements caritatifs.</p>
+      <div class="btns" style="margin-top:1.5rem">
+        <a class="btn primary" href="mailto:lafindesfaims@gmail.com?subject=Adh%C3%A9sion%20%C3%A0%20La%20Fin%20des%20Faims">Demander à adhérer</a>
+        <a class="btn ghost" href="mailto:lafindesfaims@gmail.com?subject=Faire%20un%20don">Faire un don</a>
+      </div>
+      <p class="src">Le paiement en ligne n’est pas encore activé : ces boutons ouvrent un e-mail.</p>
+    </div>
+  </section>
+
+  <section id="association" class="band">
+    <div class="wrap">
+      <h2>L’association</h2>
+      <p class="lead">Association régie par la loi du 1er juillet 1901, à durée indéterminée. Son objet : réaliser des projets visant à réduire le nombre de personnes en insécurité alimentaire dans le monde.</p>
+      <dl>
+        <dt>Direction</dt>
+        <dd>Un conseil d’administration de 10 membres, élus pour 5 ans par l’assemblée générale et rééligibles. Il se réunit au moins tous les six mois et élit un bureau (président, vice-présidents, secrétaire, trésorier).</dd>
+        <dt>Assemblée générale</dt>
+        <dd>Chaque année en juin. Les membres sont convoqués quinze jours avant. Le trésorier y présente les comptes, et l’assemblée fixe les cotisations.</dd>
+        <dt>Ressources</dt>
+        <dd>Cotisations, subventions publiques et financements européens ou internationaux, dons, mécénat, parrainage, et ventes ou événements caritatifs (produits artisanaux, repas, lotos, concerts, expositions).</dd>
+        <dt>Représentants</dt>
+        <dd>Jean Teuse, président. John Deuf, trésorier.</dd>
+      </dl>
+      <p class="src">Statuts établis à Paris, le 11 décembre 2026.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p class="lead">Une question, une envie de vous engager ? Écrivez-nous.</p>
+      <p>
+        <a href="mailto:lafindesfaims@gmail.com"><strong>lafindesfaims@gmail.com</strong></a><br>
+        55 rue du Faubourg Saint-Honoré<br>
+        75008 Paris
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 La Fin des Faims – Association loi 1901</span>
+    <span>55 rue du Faubourg Saint-Honoré, 75008 Paris</span>
+  </div>
+</footer>
+</body>
+</html>
